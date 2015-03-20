@@ -4,13 +4,11 @@
 **[WG API Sharp](WGAPISharp)** library is, as its name suggests, a library which helps people who use C# to interact with WarGaming [API](http://wargaming.net/developers/).
 
 ## News ##
-  * I have recently become a father so time is limited. I will continue on this, but it will just take a bit more :)
+### 20<sup>th</sup> March 2015 ###
+  * I started having some free time. This means I resume most of my personal projects for the open source community. WGAPISharp will have top priority because there are plenty of people that probably expect this so bare with me. :)
 
 ## Last implementations ##
-### 15<sup>th</sup> May 2014 ###
-  * A lot of changes
-  * Because I had my hands full at work development has been slow, but I can finally say that I have a somewhat stable version this is the reason I decided to launch the first version
-    * First release \o/
+### Nothing for the moment, but I will have something done ###
 
 ## Project status ##
 
@@ -21,28 +19,28 @@ For the moment I have released a beta version. I have covered most of the API ex
 ## To Do ##
 
   * Immediate things:
-    1. Cover all the methods exposed by the API
+    1. Update the library to cover all changes made to the API during this year
     1. Add unit tests to cover at least 80% of the code
 
   * Near future:
     1. See how to expose returning fields from the API
       * At the moment you can only specify a string list of fields you want to receive and by default the user gets all available fields
     1. Add more sample projects scenarios
-      * Basic
-      * Advanced
-      * Complex
+      * Basic (for the moment 1 basic should be enough to help anyone)
+      * Advanced (awaiting suggestions in the comments/mail area)
+      * Complex (awaiting suggestions in the comments/mail area)
     1. Fill the [development suggestion area](http://code.google.com/p/wg-api-sharp-library/#Development_suggestions)
 
   * Long term:
     1. Start creating the technical documentation of how things were implemented/done
-      * At the moment there are only some comments in the code, but there should also be something else available
+      * At the moment there are only some comments in the code, but there should also be something else available (probably use github's wiki)
 
 ## Development suggestions ##
-To be filled with valuable data :)
+To be filled with valuable data - whenever I'll have valuable data :)
 
 ## 3<sup>rd</sup> party ##
 The tools used to develop the library:
-  * Visual Studio 2010 Express(work) & Visual Studio 2012(home)
+  * Visual Studio 2012(home)
   * [Tortoise SVN](http://tortoisesvn.net/)
   * [Json.NET](http://james.newtonking.com/json) library
 

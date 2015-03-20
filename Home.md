@@ -1,7 +1,7 @@
 # WG API Sharp library #
 
 ## Description ##
-**[WG API Sharp](WGAPISharp.md)** library is, as its name suggests, a library which helps people who use C# to interact with WarGaming [API](http://wargaming.net/developers/).
+**[WG API Sharp](WGAPISharp)** library is, as its name suggests, a library which helps people who use C# to interact with WarGaming [API](http://wargaming.net/developers/).
 
 ## News ##
   * I have recently become a father so time is limited. I will continue on this, but it will just take a bit more :)
@@ -47,4 +47,4 @@ The tools used to develop the library:
   * [Json.NET](http://james.newtonking.com/json) library
 
 ## Disclaimer ##
-I am in no way affiliated with [WarGaming](WarGaming.md) company. This library can be considered like a wrapper over the original [API](http://wargaming.net/developers/). I have only made it easier for people to access it.
+I am in no way affiliated with [WarGaming](WarGaming) company. This library can be considered like a wrapper over the original [API](http://wargaming.net/developers/). I have only made it easier for people to access it.

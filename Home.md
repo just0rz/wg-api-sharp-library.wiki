@@ -29,7 +29,7 @@ For the moment I have released a beta version. I have covered most of the API ex
       * Basic (for the moment 1 basic should be enough to help anyone)
       * Advanced (awaiting suggestions in the comments/mail area)
       * Complex (awaiting suggestions in the comments/mail area)
-    1. Fill the [development suggestion area](http://code.google.com/p/wg-api-sharp-library/#Development_suggestions)
+    1. Fill the [development suggestion area](https://github.com/just0rz/wg-api-sharp-library/wiki#development-suggestions)
 
   * Long term:
     1. Start creating the technical documentation of how things were implemented/done

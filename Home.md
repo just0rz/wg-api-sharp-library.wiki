@@ -8,7 +8,7 @@
   * I started having some free time. This means I resume most of my personal projects for the open source community. WGAPISharp will have top priority because there are plenty of people that probably expect this so bare with me. :)
 
 ## Last implementations ##
-### Nothing for the moment, but I will have something done ###
+  * Nothing for the moment, but I will have something done
 
 ## Project status ##
 

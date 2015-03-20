@@ -6,6 +6,7 @@
 ## News ##
 ### 20<sup>th</sup> March 2015 ###
   * I started having some free time. This means I resume most of my personal projects for the open source community. WGAPISharp will have top priority because there are plenty of people that probably expect this so bare with me. :)
+  * As you can see I moved to github due to Google Code shutting down process
 
 ## Last implementations ##
   * Nothing for the moment, but I will have something done

@@ -1,0 +1,5 @@
+# Details #
+
+The full name should be: WarGaming's API C# library
+
+This will contain the basics about what the library does.

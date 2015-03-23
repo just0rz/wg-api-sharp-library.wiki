@@ -12,6 +12,10 @@ For the moment the main target is to cover all methods exposed related to World 
 ## Last implementations ##
   * Updated methods for Account, Player's Vehicles and Encyclopedia
   * Reached about 70% code coverage with unit tests - aiming for 80-90%
+    1. The "unit" tests are actually calling the API directly that's why I labeled them as integration because they actually validating the calls and response of the API.
+    1. Also each integration test implements BaseTestClass which on TestSetup(before running a test) has a sleep time of 1 second in order to avoid flooding WG's servers.
+    1. Also the BaseTestClass creates an instance of the WGApplication using the default settings and application id = "demo"
+    1. There are also a few static data which are used to call the API and have expected results. These should be changed to reflect your needs.
 
 ## Project status ##
 

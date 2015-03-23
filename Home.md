@@ -9,7 +9,8 @@
   * As you can see I moved to github due to Google Code shutting down process
 
 ## Last implementations ##
-  * Nothing for the moment, but I will have something done
+  * Updated methods for Account, Player's Vehicles and Encyclopedia
+  * Reached about 70% code coverage with unit tests - aiming for 80-90%
 
 ## Project status ##
 

@@ -18,7 +18,7 @@ For the moment the main target is to cover all methods exposed related to World 
   * I have added **PlayerRatings** methods (not published, but they will soon be available with the new branch)
 
 ## Project status ##
-
+![Build status](http://just.go.ro:9550/buildStatus/icon?job=WG%20API%20Sharp%20Library)
 <font color='orange'><b>Beta launched</b></font>
 
 For the moment I have released a beta version. I have covered most of the API exposed methods. <del>I feel that future changes should not shake the entities too much.</del>
